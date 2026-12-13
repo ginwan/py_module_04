@@ -20,7 +20,7 @@ def ft_archive_creation() -> None:
         print(f"File '{file_name}' close.\n")
 
         print("Transform data:")
-        lines = file_content.split('\n')
+        lines = file_content.splitlines()
         new_content = ""
         print("---\n")
         for line in lines:
